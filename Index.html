@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>FoodNest Landing Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+background:
+linear-gradient(
+rgba(255,255,255,0.8),
+rgba(255,230,200,0.9)
+),
+url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+
+background-size:cover;
+background-attachment:fixed;
+
+}
+
+
+/* Header */
+
+header{
+
+height:80px;
+background:white;
+display:flex;
+justify-content:space-around;
+align-items:center;
+box-shadow:0 3px 10px #ccc;
+
+}
+
+
+.logo{
+
+font-size:30px;
+font-weight:bold;
+color:#ff6600;
+
+}
+
+
+.logo span{
+
+color:#222;
+
+}
+
+
+
+nav a{
+
+text-decoration:none;
+margin:15px;
+color:#333;
+font-weight:bold;
+
+}
+
+
+
+button{
+
+background:#ff6600;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+cursor:pointer;
+font-size:16px;
+
+}
+
+
+
+
+/* Hero */
+
+.hero{
+
+height:500px;
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:40px;
+
+}
+
+
+
+.hero h1{
+
+font-size:55px;
+color:#222;
+
+}
+
+
+
+.hero p{
+
+font-size:20px;
+margin:20px 0;
+width:450px;
+
+}
+
+
+
+.food{
+
+font-size:100px;
+animation:float 2s infinite alternate;
+
+}
+
+
+
+@keyframes float{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-25px);
+}
+
+}
+
+
+
+
+
+/* Features */
+
+
+.features{
+
+background:white;
+padding:50px;
+text-align:center;
+
+}
+
+
+
+.features h2{
+
+font-size:35px;
+
+}
+
+
+
+.cards{
+
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+
+}
+
+
+
+.card{
+
+background:#fff1e6;
+width:220px;
+padding:30px;
+border-radius:20px;
+
+box-shadow:0 5px 15px #ccc;
+
+font-size:35px;
+
+}
+
+
+
+.card h3{
+
+font-size:22px;
+margin:15px;
+
+}
+
+
+
+.card p{
+
+font-size:16px;
+
+}
+
+
+
+
+footer{
+
+background:#ff6600;
+color:white;
+text-align:center;
+padding:20px;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+
+<div class="logo">
+🍴 Food<span>Nest</span>
+</div>
+
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Menu</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+
+</nav>
+
+
+<button onclick="login()">
+Login
+</button>
+
+
+</header>
+
+
+
+
+<section class="hero">
+
+
+<div>
+
+<h1>
+Good Food<br>
+Good Mood 😋
+</h1>
+
+
+<p>
+Order your favourite food from best restaurants
+and get it delivered hot & fresh 🚴🍕
+</p>
+
+
+<button onclick="order()">
+Order Now 🍔
+</button>
+
+
+</div>
+
+
+
+<div class="food">
+
+🍕 🍔 🍟
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="features">
+
+
+<h2>
+Why Choose FoodNest? 🤩
+</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+🚚
+
+<h3>
+Fast Delivery
+</h3>
+
+<p>
+Quick doorstep delivery
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+🍽️
+
+<h3>
+Variety Food
+</h3>
+
+<p>
+Many dishes available
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+🔒
+
+<h3>
+Secure Payment
+</h3>
+
+<p>
+Safe transactions
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+<footer>
+
+<h2>
+FoodNest 🍴
+</h2>
+
+<p>
+© 2026 FoodNest All Rights Reserved
+</p>
+
+</footer>
+
+
+
+
+<script>
+
+
+function order(){
+
+alert("🍔 Your Food Order Placed Successfully!");
+
+}
+
+
+
+function login(){
+
+alert("Welcome to FoodNest 😄");
+
+}
+
+
+</script>
+
+
+</body>
+</html>
